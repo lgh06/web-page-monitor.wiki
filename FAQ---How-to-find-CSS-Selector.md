@@ -3,7 +3,7 @@ If you do not have Chrome browser installed yet, go to [here](https://www.google
 
 In Chrome browser, right click a web page, then click "Inspect".  Or, press Ctrl + Shift + I (Windows/Linux) / Command + Option+ J (Mac).  
 在Chrome浏览器内，点击右键，选择“检查”。  或者，同时按住Ctrl + Shift + I (Windows/Linux) / Command + Option+ J (Mac)。  
-![Chrome Inspect](/images/1.png "Chrome Inspect - zh")
+![Chrome Inspect](images/1.png "Chrome Inspect - zh")
 
 
 
