@@ -1,0 +1,1 @@
+In Chrome browser, right click a web page, then click "Inspect".
