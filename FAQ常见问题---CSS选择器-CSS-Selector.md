@@ -5,10 +5,12 @@ The easist way to get a web page area's CSS selector is by using Chrome browser.
 如果你还没有安装谷歌Chrome浏览器，去[这里](https://www.google.cn/chrome/?standalone=1)下载并安装。  
 
 2. Open a web page, then press Ctrl + Shift + C (Windows/Linux) / Command + Option+ C (Mac).  Move your mouse so that the blue shaded area covers the area where you want to detect changes to the page, and then click the left mouse button. You will see that the corresponding piece of code in the code area below is also shaded blue.  
+![Chrome Inspect](images/2-en.png)  
 打开一个网页，同时按住Ctrl + Shift + C (Windows/Linux) / Command + Option+ C (Mac)。移动鼠标，让蓝色阴影区域覆盖你想检测网页变化的区域，然后点击鼠标左键。你会看到下方的代码区域内相对应的一段代码也加上了蓝色阴影。  
-![Chrome Inspect](images/2.1-zh.png)  
+![Chrome Inspect](images/2-zh.png)  
 
 3. In the blue shaded code area below, click the right mouse button, find "Copy", find "Copy selector", and click the left mouse button.  
+![Chrome Inspect](images/3-en.png)  
 在下方有蓝色阴影的代码区域内，点击鼠标右键，找到“复制”，找到“复制selector”，点击鼠标左键。  
 ![Chrome Inspect](images/3-zh.png)  
 
@@ -26,8 +28,8 @@ The easist way to get a web page area's CSS selector is by using Chrome browser.
 
 
 6. Click the  small icon with a small arrow, then click .  
-![Chrome Inspect](images/4-zh.png)  
-找到这个有小箭头的小图标，点击鼠标左键。
+![Chrome Inspect](images/4-en.png)  
+找到这个有小箭头的小图标，点击鼠标左键。  
 ![Chrome Inspect](images/4-zh.png)  
 
 7. Then you should read step 2, go on moving your mouse and let blue shaded area covers the area you wanna check.  
