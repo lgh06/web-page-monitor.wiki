@@ -22,15 +22,15 @@ The easist way to get a web page area's CSS selector is by using Chrome browser.
 ### 如果你按了键盘的三个键，没有任何东西出现；或者没有键盘，看下面：  
 
 5. In Chrome browser, right click a web page, then click "Inspect". ( Or, press Ctrl + Shift + I (Windows/Linux) / Command + Option+ J (Mac). )  
-![Chrome Inspect](images/1-en.png)  
+![Chrome Inspect](images/5-en.png)  
 在Chrome浏览器内，点击鼠标右键，选择“检查”。(  或者，同时按住Ctrl + Shift + I (Windows/Linux) / Command + Option+ J (Mac)。)  
-![Chrome Inspect](images/1-zh.png)  
+![Chrome Inspect](images/5-zh.png)  
 
 
 6. Click the  small icon with a small arrow, then click .  
-![Chrome Inspect](images/4-en.png)  
+![Chrome Inspect](images/6-en.png)  
 找到这个有小箭头的小图标，点击鼠标左键。  
-![Chrome Inspect](images/4-zh.png)  
+![Chrome Inspect](images/6-zh.png)  
 
 7. Then you should read step 2, go on moving your mouse and let blue shaded area covers the area you wanna check.  
 然后你就可以回到第2步，继续，移动鼠标，让蓝色区域覆盖你想检测的区域。 
